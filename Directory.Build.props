@@ -1,0 +1,9 @@
+<Project>
+  <Import Project="$(MSBuildThisFileDirectory)Directory.Build.user.props" Condition="Exists('$(MSBuildThisFileDirectory)Directory.Build.user.props')" />
+  <PropertyGroup>
+    <YargInstallDir Condition="'$(YargInstallDir)' == ''">$(LocalAppData)\YARC\YARG Installs\YOUR_INSTALL_ID\installation</YargInstallDir>
+    <YargManagedDir>$(YargInstallDir)\YARG_Data\Managed</YargManagedDir>
+    <BepInExCoreDir>$(YargInstallDir)\BepInEx\core</BepInExCoreDir>
+    <YargPluginDeployDir>$(YargInstallDir)\BepInEx\plugins\RogueYARG</YargPluginDeployDir>
+  </PropertyGroup>
+</Project>

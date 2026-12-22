@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.log
+Directory.Build.user.props
+pedais_e_consumiveis.xlsx
+pedais_e_consumiveis.csv
